@@ -146,9 +146,16 @@ export function BruinBreakdownModal({ open, onClose }: BruinBreakdownModalProps)
         <div className="relative aspect-[16/9] bg-[#07080b] overflow-hidden">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/images/bhangra-leap-saap.jpg"
+            src="/images/actual.JPG"
+            alt=""
+            aria-hidden="true"
+            className="absolute inset-0 w-full h-full object-fill blur-2xl opacity-30 brightness-50 pointer-events-none"
+          />
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img
+            src="/images/actual.JPG"
             alt="Bruin Prelims stage breakdown frame"
-            className="w-full h-full object-cover opacity-55"
+            className="relative h-full w-auto mx-auto opacity-65"
           />
           <div className="absolute inset-0 telemetry-grid-fine pointer-events-none" />
 
