@@ -10,18 +10,18 @@
   --bai-color-surface: #121316;
   --bai-color-surface-dim: #0d0e11;
   --bai-color-surface-bright: #2b2d34;
-  
-  --bai-color-container-lowest: #090a0c;
-  --bai-color-container-low: #18191d;
-  --bai-color-container: #1e2025;
-  --bai-color-container-high: #272930;
-  --bai-color-container-highest: #333640;
+
+  --bai-color-container-lowest: #0d0e11;
+  --bai-color-container-low: #1b1b1f;
+  --bai-color-container: #222328;
+  --bai-color-container-high: #2b2d34;
+  --bai-color-container-highest: #363841;
 
   /* Accent & Energy Colors */
   --bai-color-primary: #f58220;
-  --bai-color-primary-hover: #fa953c;
+  --bai-color-primary-hover: #ff9436;
   --bai-color-primary-active: #d96f13;
-  --bai-color-primary-glow: rgba(245, 130, 32, 0.2);
+  --bai-color-primary-glow: rgba(245, 130, 32, 0.22);
   --bai-color-primary-subtle: rgba(245, 130, 32, 0.1);
 
   /* Functional Status & Telemetry */
@@ -44,52 +44,16 @@
   --bai-color-border-subtle: rgba(255, 255, 255, 0.08);
   --bai-color-border-medium: rgba(255, 255, 255, 0.14);
   --bai-color-border-strong: rgba(255, 255, 255, 0.24);
-  --bai-color-border-accent: rgba(245, 130, 32, 0.45);
+  --bai-color-border-accent: rgba(245, 130, 32, 0.48);
 
   /* ==========================================================================
-     Typography Tokens
+     Typography Tokens (Preserved from DESIGN.md)
      ========================================================================== */
   --bai-font-display: 'Clash Display', -apple-system, BlinkMacSystemFont, sans-serif;
   --bai-font-sans: var(--font-sans, 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif);
-  --bai-font-mono: var(--font-mono, 'Geist Mono', monospace);
+  --bai-font-mono: var(--font-mono, 'Geist Mono', SFMono-Regular, Menlo, Consolas, monospace);
 
-  /* Font Sizes & Line Heights */
-  --bai-text-xs: 0.6875rem;     /* 11px */
-  --bai-text-sm: 0.8125rem;     /* 13px */
-  --bai-text-base: 0.875rem;    /* 14px */
-  --bai-text-md: 1rem;          /* 16px */
-  --bai-text-lg: 1.125rem;      /* 18px */
-  --bai-text-xl: 1.25rem;       /* 20px */
-  --bai-text-2xl: 1.5rem;       /* 24px */
-  --bai-text-3xl: 1.75rem;      /* 28px */
-
-  --bai-leading-tight: 1.15;
-  --bai-leading-snug: 1.25;
-  --bai-leading-normal: 1.45;
-  --bai-leading-relaxed: 1.6;
-
-  --bai-tracking-tighter: -0.03em;
-  --bai-tracking-tight: -0.015em;
-  --bai-tracking-normal: 0em;
-  --bai-tracking-wide: 0.04em;
-  --bai-tracking-widest: 0.08em;
-
-  /* ==========================================================================
-     Spacing & Layout
-     ========================================================================== */
-  --bai-space-1: 0.25rem;   /* 4px */
-  --bai-space-2: 0.5rem;    /* 8px */
-  --bai-space-3: 0.75rem;   /* 12px */
-  --bai-space-4: 1rem;      /* 16px */
-  --bai-space-5: 1.25rem;   /* 20px */
-  --bai-space-6: 1.5rem;    /* 24px */
-  --bai-space-8: 2rem;      /* 32px */
-  --bai-space-10: 2.5rem;   /* 40px */
-  --bai-space-12: 3rem;     /* 48px */
-
-  /* ==========================================================================
-     Radii
-     ========================================================================== */
+  /* Radii */
   --bai-radius-xs: 4px;
   --bai-radius-sm: 8px;
   --bai-radius-md: 10px;
@@ -97,17 +61,13 @@
   --bai-radius-xl: 18px;
   --bai-radius-full: 9999px;
 
-  /* ==========================================================================
-     Shadows & Elevations
-     ========================================================================== */
-  --bai-shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.4);
-  --bai-shadow-card: 0 4px 20px -2px rgba(0, 0, 0, 0.55);
-  --bai-shadow-elevated: 0 12px 36px -4px rgba(0, 0, 0, 0.75);
-  --bai-glow-primary: 0 0 16px rgba(245, 130, 32, 0.35);
+  /* Shadows & Elevations */
+  --bai-shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.45);
+  --bai-shadow-card: 0 6px 24px -4px rgba(0, 0, 0, 0.6);
+  --bai-shadow-elevated: 0 16px 40px -6px rgba(0, 0, 0, 0.8);
+  --bai-glow-primary: 0 0 20px rgba(245, 130, 32, 0.3);
 
-  /* ==========================================================================
-     Transitions
-     ========================================================================== */
+  /* Transitions */
   --bai-transition-fast: 120ms cubic-bezier(0.16, 1, 0.3, 1);
   --bai-transition-normal: 200ms cubic-bezier(0.16, 1, 0.3, 1);
 }

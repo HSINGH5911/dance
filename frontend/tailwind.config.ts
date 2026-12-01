@@ -42,6 +42,9 @@ const config: Config = {
           DEFAULT: "var(--bai-color-danger)",
           subtle: "var(--bai-color-danger-subtle)",
         },
+        error: {
+          DEFAULT: "var(--bai-color-danger)",
+        },
         info: {
           DEFAULT: "var(--bai-color-info)",
           subtle: "var(--bai-color-info-subtle)",
@@ -74,6 +77,10 @@ const config: Config = {
         card: "var(--bai-shadow-card)",
         elevated: "var(--bai-shadow-elevated)",
         glow: "var(--bai-glow-primary)",
+      },
+      transitionDuration: {
+        fast: "120ms",
+        normal: "200ms",
       },
     },
   },

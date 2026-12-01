@@ -17,9 +17,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Bhangra AI — Athletic Choreography Telemetry",
+  title: "Bhangra AI — Upload Any Bhangra Video & Learn Every Step",
   description:
-    "High-performance sports telemetry meets rhythmic Punjabi folk dance heritage. Count-by-count choreography breakdown and pose analytics.",
+    "Upload any Bhangra dance video to get automated 8-count step breakdowns, biomechanical joint & prop cues, and 0.5x drill loops — for solo learners and competitive teams.",
 };
 
 export default function RootLayout({
@@ -30,9 +30,9 @@ export default function RootLayout({
   return (
     <html
       lang="en"
-      className={`${plusJakartaSans.variable} ${geistMono.variable} dark`}
+      className={`${plusJakartaSans.variable} ${geistMono.variable} dark scroll-smooth`}
     >
-      <body className="antialiased min-h-screen bg-surface text-text-primary selection:bg-primary selection:text-surface-dim font-sans">
+      <body className="antialiased min-h-screen bg-surface text-text-primary selection:bg-primary selection:text-surface-dim font-sans overflow-x-hidden">
         {children}
       </body>
     </html>
