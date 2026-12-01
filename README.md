@@ -144,12 +144,14 @@ Initial MVP
    uv run uvicorn app.main:app --reload --port 8000
    API documentation:
 
-http://localhost:8000/docs 5. Start the frontend
-In another terminal:
-cd frontend
-npm install
-npm run dev
-Frontend:
+http://localhost:8000/docs
+
+5. Start the frontend
+   In another terminal:
+   cd frontend
+   npm install
+   npm run dev
+   Frontend:
 
 http://localhost:3000
 Development Roadmap
